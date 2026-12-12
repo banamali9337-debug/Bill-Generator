@@ -1,11 +1,13 @@
 *{
     margin: 0;
+    box-sizing: border-box;
 }
 .bg-image {
     background-image: linear-gradient(to right, rgba(0, 0, 0, 0.603), rgba(0,0,0,0.497) ) , url(../Images/pexels-pixabay-237371\ 1\ \(1\).png);
     background-position: center;
     background-size: cover;
-    height: 85vh;
+    min-height: 100vh;
+    height: auto;
     padding: 4%;
 }
 
@@ -23,12 +25,14 @@
     gap: 30px;
     margin-top: 40px;
     justify-content: center;
+    flex-wrap: wrap;
 
 }
 
 .bg-image .card{
     background-color: rgba(225, 225, 225, 0.751);
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
     padding: 1.8%;
     border-radius: 10px;
 }
@@ -123,6 +127,58 @@
     .head2 { color: #111; }
     .input-box { break-inside: avoid; }
     .invoice-header { border-bottom: 1px solid #bbb; padding-bottom: 16px; }
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 900px) {
+    .bg-image .cards {
+        gap: 20px;
+    }
+
+    .bg-image .card {
+        max-width: 500px;
+        padding: 20px;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 600px) {
+    .bg-image {
+        padding: 20px 12px;
+    }
+
+    .main-h1 {
+        font-size: 25px;
+        padding-top: 20px;
+    }
+
+    .bg-image .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin-top: 25px;
+    }
+
+    .bg-image .card {
+        width: 100%;
+        max-width: 400px;
+        padding: 18px;
+    }
+
+    .bg-image .cards .card .input-box {
+        gap: 10px;
+        align-items: center;
+    }
+
+    .bg-image .cards .card .input-box input,
+    .bg-image .cards .card .input-box select {
+        width: 55%;
+        min-width: 0;
+    }
+
+    .rate-line p {
+        min-width: 0;
+    }
 }
 
 .thank-you {
