@@ -36,13 +36,13 @@
 .bg-image .cards .card .input-box {
     display: flex;
     justify-content: space-between;
-    margin-top: 10px;
+    margin-top: 9px;
 }
 
 .bg-image .cards .card .input-box input {
     width: 200px;
     height: 20px;
-    border-radius: 3px;
+    border-radius: 3.5px;
     border: 1px solid black;
     background-color: #dbd5d3;
 }
@@ -60,13 +60,11 @@
     margin-top: 40px;
 }
 
-
-
 .bg-image .cards .card .bg-image-btn button {
     background-color: #00b67a;
     width: 100px;
     color: white;
-    padding: 5px;
+    padding: 6px;
     border: none;
     border-radius: 30px;
 }
@@ -92,7 +90,7 @@
 .rate-line p { min-width: 205px; text-align: center; }
 
 @media print {
-    @page { size: A5; margin: 18mm; }
+    @page { size: A9; margin: 10mm; }
 
     body, .bg-image {
         background: #d4a7a7 !important;
@@ -127,3 +125,23 @@
     .invoice-header { border-bottom: 1px solid #bbb; padding-bottom: 16px; }
 }
 
+.thank-you {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 10px;
+    border-top: 1px dashed #999;
+}
+
+.thank-you {
+    display: none;
+}
+
+@media print {
+    .thank-you {
+        display: block;
+        text-align: center;
+        margin-top: 20px;
+        padding-top: 10px;
+        border-top: 1px dashed #999;
+    }
+}
