@@ -21,14 +21,15 @@
 .bg-image .cards{
     display: flex;
     gap: 30px;
-    margin-top: 50px;
+    margin-top: 40px;
     justify-content: center;
+
 }
 
 .bg-image .card{
     background-color: rgba(225, 225, 225, 0.751);
     width: 400px;
-    padding: 3%;
+    padding: 1.8%;
     border-radius: 10px;
 }
 
