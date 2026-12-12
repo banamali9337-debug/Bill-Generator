@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Bill Generator</title>
+    <link rel="stylesheet" href="./Assets/css/style.css">
+</head>
+
+<body>
+
+    <section class="bg-image">
+        <div>
+            <h1 class="main-h1">Hotel Bill Generator</h1>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <h2>Book Your Room!</h2>
+                <div class="input-box">
+                    <label for="get_name">Name</label>
+                    <input type="text" id="get_name">
+                </div>
+                <div class="input-box">
+                    <label for="get_num">Mobile No.</label>
+                    <input type="tel" id="get_num" inputmode="numeric" maxlength="10">
+                </div>
+                <div class="input-box">
+                    <label for="get_age">Age</label>
+                    <input type="number" id="get_age">
+                </div>
+                <div class="input-box">
+                    <label for="get_addr">Address</label>
+                    <input type="text" id="get_addr">
+                </div>
+                <div class="input-box">
+                    <label for="get_gender">Gender</label>
+                    <select id="get_gender">
+                        <option selected disabled style="text-align: center;">----Selected----</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label for="get_roomtype">Room Type</label>
+                    <select id="get_roomtype">
+                        <option selected disabled style="text-align: center;">----Selected----</option>
+                        <option value="Silver">Silver</option>
+                        <option value="Gold">Gold</option>
+                        <option value="Premium">Premium</option>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label for="get_days">No. of Days</label>
+                    <input type="number" id="get_days" min="1" step="1">
+                </div>
+                <div class="input-box rate-line">
+                    <label>Room rate</label>
+                    <p id="show_rate_hint">Select a room type</p>
+                </div>
+                <div class="bg-image-btn">
+                    <button onclick="HBG()">Book</button>
+
+                    
+                </div>
+
+            </div>
+            <div class="card">
+                <header class="invoice-header">
+                    <h2>Hotel Bill Generator</h2>
+                    <p class="invoice-label">GUEST BOOKING INVOICE</p>
+                </header>
+                <h2 class="head2">Booking Confirmation!</h2>
+                <div class="input-box"><label>Booking ID:-</label><p id="show_booking_id"></p></div>
+                <div class="input-box"><label>Booking Date:-</label><p id="show_booking_date"></p></div>
+                <div class="input-box">
+                    <label>Name:-</label>
+                    <p id="show_name"></p>
+                </div>
+                <div class="input-box">
+                    <label>Contact No:-</label>
+                    <p id="show_num"></p>
+                </div>
+                <div class="input-box">
+                    <label>Age:-</label>
+                    <p id="show_age"></p>
+                </div>
+                <div class="input-box">
+                    <label>Address:-</label>
+                    <p id="show_addr"></p>
+                </div>
+                <div class="input-box">
+                    <label>Gender:-</label>
+                    <p id="show_gender"></p>
+                </div>
+                <div class="input-box">
+                    <label for="">Room Type:-</label>
+                    <p id="show_roomtype"></p>
+                </div>
+                <div class="input-box">
+                    <label>Booking Amount:-</label>
+                    <p id="show_booking_amt"></p>
+                </div>
+                <div class="input-box">
+                    <label>GST:-</label>
+                    <p id="show_gst"></p>
+                </div>
+                <div class="input-box">
+                    <label>Total Amount:-</label>
+                    <p id="show_total"></p>
+                </div>
+                <div class="bg-image-btn print-actions">
+                    <button type="button" id="print_button" onclick="window.print()" hidden>Print</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="./Assets/JS/script.js"></script>
+</body>
+
+</html>
